@@ -1,5 +1,7 @@
 # TestToggleButton
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/TestToggleButton/).
+
 Tool to test the ToggleButton classes, written in C++ using Qt and Wt.
 
 ![TestToggleButton menu v2.0](Screenshots/TestToggleButtonMenu_2_0.png)
