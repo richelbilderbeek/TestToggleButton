@@ -8,5 +8,4 @@ TestToggleButton is one of [Richèl Bilderbeek's testing tools](https://richelbi
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestToggleButton)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
